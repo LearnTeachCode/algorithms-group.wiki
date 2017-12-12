@@ -4,6 +4,11 @@
 - [**CodeQuizzes**](http://www.codequizzes.com) - Beginner-friendly and a great way to go over CS concepts before an interview, flashcard style.
 - [**Google CodeJam**](https://code.google.com/codejam/) - Good resource for reading up on past competitions as Google goes over the code afterwards.
 
+- [How do you judge a JavaScript programmer by only 5 questions?](https://www.quora.com/How-do-you-judge-a-JavaScript-programmer-by-only-5-questions)
+- [How do you judge a Python programmer by only 5 questions?](https://www.quora.com/How-do-you-judge-a-Python-programmer-by-only-5-questions)
+- [How do judge a Java programmer with only 5 questions?](https://www.quora.com/How-do-you-judge-a-Java-programmer-with-only-5-questions)
+- [How do you judge a Ruby programmer with only 5 questions?](https://www.quora.com/How-do-you-judge-a-Ruby-programmer-with-only-5-questions)
+
 
 - [**RegEx Crossword**](https://regexcrossword.com) Who even knew that this existed. If you hate RegEx, this will give you nightmares.  
 
