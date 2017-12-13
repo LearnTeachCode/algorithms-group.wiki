@@ -22,3 +22,5 @@ You do need to read/parse the file before you even have something to work with, 
 [**Leet Code**](https://leetcode.com/problemset/algorithms/) - geared towards interviewing but levels of challenge difficulty range from Easy to Hard. Premium subscribers can get [mock interviews](https://leetcode.com/mockinterview/) utilizing questions for companies like Google or Facebook.
 
 [**Exercism**](http://exercism.io) - there's some setup involved like [installing the Command-Line Client](http://exercism.io/clients/cli), but there's a test suite included so you can practice Test-Driven Development and the command line. You can compare to other submissions and get feedback, and have different iterations of your code if you want to optimize its performance. And you'll have a local copy of your code. 
+
+[**Firecode**](https://www.firecode.io/) - Firecode judges your current level of algorithms knowledge and utilizes that to assign problems to stretch your knowledge. The difficulty of the problems slowly increases as you solve more problems and level up. It encourages you to review problems you've seen before and also includes hints for when you're stuck on a problem. 
