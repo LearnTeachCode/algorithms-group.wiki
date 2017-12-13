@@ -1,5 +1,5 @@
 - [**Home**](https://github.com/LearnTeachCode/algorithms-group/wiki)
 
-- [**Resources**](https://github.com/LearnTeachCode/algorithms-group/wiki/Resources)
+- [**Code Practice**](https://github.com/LearnTeachCode/algorithms-group/wiki/Code-Practice)
 
 - [**Event Organizing**](https://github.com/LearnTeachCode/algorithms-group/wiki/Event-Organizing)
