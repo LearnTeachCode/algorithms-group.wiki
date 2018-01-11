@@ -3,10 +3,9 @@
 - [**Chicago Tech Interviews**](http://www.chicagotechinterviews.com)
 - [**CodeQuizzes**](http://www.codequizzes.com) - Beginner-friendly and a great way to go over basic CS concepts before an interview, flashcard style.
 - [**Google CodeJam**](https://code.google.com/codejam/) - Good resource for reading up on past competitions as Google goes over the code afterwards.
-- [**Interviews**](https://github.com/kdn251/interviews) - GitHub repo of challenge solutions to Cracking the Code Interview, Leet Code and companies (Amazon, Google, Facebook, Twitter)
 
 - How do you judge a...
-  - [**JavaScript** programmer by only 5 questions?](https://www.quora.com/How-do-you-judge-a-JavaScript-programmer-by-only-5-questions)c
+  - [**JavaScript** programmer by only 5 questions?](https://www.quora.com/How-do-you-judge-a-JavaScript-programmer-by-only-5-questions)
   - [**Python** programmer by only 5 questions?](https://www.quora.com/How-do-you-judge-a-Python-programmer-by-only-5-questions)
   - [**Java** programmer with only 5 questions?](https://www.quora.com/How-do-you-judge-a-Java-programmer-with-only-5-questions)
 
