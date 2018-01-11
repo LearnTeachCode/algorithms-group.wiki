@@ -1,3 +1,5 @@
+[**Interviews** GitHub Repo from kdn251](https://github.com/kdn251/interviews) - great collection of solutions to code challenges from Cracking The Coding Interview, LeetCode, as well as from select companies (Google, Facebook and Amazon, for example). Recommend that you attempt your solution first and then take a peek here.
+
 ## Practice Code Challenges
 
 [**CodeFights**](https://codefights.com) - competing against a bot and earn coins that you can exchange for things! Great for beginners and those who love graphical interfaces. There's a study plan that focuses specifically on [Interview Practice](https://codefights.com/interview-practice). 
