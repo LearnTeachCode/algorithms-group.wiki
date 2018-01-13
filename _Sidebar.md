@@ -4,7 +4,7 @@
 
 - [**Mock Interviews**](https://github.com/LearnTeachCode/algorithms-group/wiki/Mock-Interviews)
 
-- [Tech Interview Questions](https://github.com/LearnTeachCode/algorithms-group/wiki/Tech-Interview-Questions-prep)
+- [**Tech Interview Questions**](https://github.com/LearnTeachCode/algorithms-group/wiki/Tech-Interview-Questions-prep)
 
 - [**Tutorials**](https://github.com/LearnTeachCode/algorithms-group/wiki/Tutorials)
 
