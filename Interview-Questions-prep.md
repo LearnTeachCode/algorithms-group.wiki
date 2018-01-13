@@ -1,1 +1,1 @@
-[**RESTful** Interview Questions](https://www.tutorialspoint.com/restful/restful_interview_questions.htm)
+[**RESTful** Interview Questions](https://www.tutorialspoint.com/restful/restful_interview_questions.htm) - great resource for reviewing **REST** architectural concepts, includes multiple choice mock test.
