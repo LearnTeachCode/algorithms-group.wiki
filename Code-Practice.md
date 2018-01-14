@@ -2,7 +2,7 @@
 
 ## Practice Code Challenges
 
-[**CodeFights**](https://codefights.com) - competing against a bot and earn coins that you can exchange for things! Great for beginners and those who love graphical interfaces. There's a study plan that focuses specifically on [Interview Practice](https://codefights.com/interview-practice). 
+[**CodeFights**](https://codefights.com) - competing against a bot and earn coins that you can exchange for things! Great for beginners and those who love graphical interfaces. There's a study plan that focuses specifically on [Interview Practice](https://codefights.com/interview-practice). Be sure to click on the **topics** button as they have a very nice overview of data structures, going over *Big O*. *For example*: [Arrays](https://codefights.com/interview-practice/topics/arrays/tutorial).
 
 [**HackerRank**](https://www.hackerrank.com) - Author of *Cracking the Coding Interview*, Gayle Laakmann McDowell, put together some videos for HackerRank, going over some of the problems from the book. Clear and to the point. 
 You do need to read/parse the file before you even have something to work with, though. So be sure to do this exercise, first and bookmark, as not all challenges will include *stdin/stdout* code and then you'll be wondering forever, why your code is not passing or returns an error: [Solve Me First](https://www.hackerrank.com/challenges/solve-me-first/problem)
