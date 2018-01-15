@@ -1,5 +1,7 @@
 [**Interviews** GitHub Repo from kdn251](https://github.com/kdn251/interviews) - great collection of solutions to code challenges from Cracking The Coding Interview, LeetCode, as well as from select companies (Google, Facebook and Amazon, for example). Recommend that you attempt your solution first and then take a peek here.
 
+[**CodeQuizzes**](http://www.codequizzes.com) - Beginner-friendly way to cover some topics before an interview, flashcard style. CS concepts are not that deep nor wide but it's great for checking more language specific quirks. 
+
 ## Practice Code Challenges
 
 [**CodeFights**](https://codefights.com) - competing against a bot and earn coins that you can exchange for things! Great for beginners and those who love graphical interfaces. There's a study plan that focuses specifically on [Interview Practice](https://codefights.com/interview-practice). Be sure to click on the **topics** button as they have a very nice overview of data structures, going over *Big O*. *For example*: [Arrays](https://codefights.com/interview-practice/topics/arrays/tutorial).
