@@ -9,3 +9,5 @@
 - [**Tutorials**](https://github.com/LearnTeachCode/algorithms-group/wiki/Tutorials)
 
 - [**Event Organizing**](https://github.com/LearnTeachCode/algorithms-group/wiki/Event-Organizing)
+
+- [LTC Study Guides](https://github.com/LearnTeachCode/algorithms-group/wiki/LTC-Study-Guides)
