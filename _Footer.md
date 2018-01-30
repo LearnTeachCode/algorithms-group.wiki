@@ -1,1 +1,1 @@
-[Learn Teach Code - Algorithm Study Group](https://github.com/LearnTeachCode/algorithms-group)
+[**Learn Teach Code** - Algorithm Study Group](https://github.com/LearnTeachCode/algorithms-group)
