@@ -2,8 +2,8 @@
 
 [**CodeQuizzes**](http://www.codequizzes.com) - Beginner-friendly way to cover some topics before an interview, flashcard style. CS concepts are not that deep nor wide but it's great for checking more language specific quirks. 
 
-[**RegEx Crossword**](https://regexcrossword.com) Who even knew that this existed. If you hate *RegEx*, this will give you nightmares, or could quite possibly give you a whole new appreciation for it. If you'd like to learn there are some tutorials and challenges to help you overcome your fear of *RegEx*.
-
+[**RegEx Crossword**](https://regexcrossword.com) Who even knew that this existed. If you hate *RegEx*, this will give you nightmares, or could quite possibly give you a whole new appreciation for it. Check out the tutorials and challenges to help you overcome your fear of *RegEx*. Use [Scriptular.com](http://scriptular.com) editor to test your JavaScript and [Rubular.com](http://rubular.com) for Ruby.
+ 
 [**Chicago Tech Interviews**](http://www.chicagotechinterviews.com)
 
 ## Practice Code Challenges
