@@ -1,4 +1,4 @@
-[The ultimate guide to acing your Technical Interview](https://learntocodewith.me/posts/technical-interview/) - A great beginner's guide to breaking down what technical interview can be like and provides some links to some really good resources. 
+[**The ultimate guide to acing your Technical Interview**](https://learntocodewith.me/posts/technical-interview/) - A great beginner's guide to breaking down what technical interview can be like and provides some links to some really good resources. 
 
 [**Geeks for Geeks**, a computer science portal for geeks](http://www.geeksforgeeks.org/) - Extensive resource for Tech Interview prep, including practice quizzes on Computer Science theory and fundamentals. 
 
