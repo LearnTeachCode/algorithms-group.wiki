@@ -1,3 +1,5 @@
+[The ultimate guide to acing your Technical Interview](https://learntocodewith.me/posts/technical-interview/) - A great beginner's guide to breaking down what technical interview can be like and provides some links to some really good resources. 
+
 [**Geeks for Geeks**, a computer science portal for geeks](http://www.geeksforgeeks.org/) - Extensive resource for Tech Interview prep, including practice quizzes on Computer Science theory and fundamentals. 
 
 [**Hired in Tech**](https://www.hiredintech.com/) - online platform that contains lessons in **algorithms**, **system design** and **soft skills** for tech interviews
@@ -10,4 +12,4 @@
 
 [**RESTful** Interview Questions](https://www.tutorialspoint.com/restful/restful_interview_questions.htm) - great resource for reviewing **REST** architectural concepts, includes multiple choice mock test.
 
-[**System Design** Interview](https://github.com/checkcheckzz/system-design-interview) - GitHub repo linking to resources to prep for reviewing **System Design**. This repo is huge. 
+[**System Design** Interview](https://github.com/checkcheckzz/system-design-interview) - GitHub repo linking to resources to prep for reviewing **System Design**. This repo is huge!!
