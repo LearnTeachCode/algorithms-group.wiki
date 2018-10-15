@@ -6,6 +6,8 @@
 
 [**Reddit** - Here's how to prepare for tech interviews](https://www.reddit.com/r/cscareerquestions/comments/1jov24/heres_how_to_prepare_for_tech_interviews/)
 
+[50+ Data Structure and Algorithms Interview Questions for Programmers](https://hackernoon.com/50-data-structure-and-algorithms-interview-questions-for-programmers-b4b1ac61f5b0)
+
 [**Front-end Job Interview Questions**](https://github.com/h5bp/Front-end-Developer-Interview-Questions) - GitHub repo collection of interview questions geared towards front-end.
 
 [**TechBeamers**](http://www.techbeamers.com) contains tutorials for learning programming and test automation but also prep for tech interview questions about **Selenium**, **Java**, **Python** and **Linux**.
