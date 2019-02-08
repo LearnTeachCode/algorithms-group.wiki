@@ -4,7 +4,7 @@
 
 [**Hired in Tech**](https://www.hiredintech.com/) - online platform that contains lessons in **algorithms**, **system design** and **soft skills** for tech interviews
 
-[Algorithms in JavaScript](https://medium.com/siliconwat/algorithms-in-javascript-b0bed68f4038) - collection of problems to master
+[Algorithms in JavaScript](https://medium.com/siliconwat/algorithms-in-javascript-b0bed68f4038) - collection of problems to master with solutions. Best to attempt first and then peek at solutions
 
 [**Reddit** - Here's how to prepare for tech interviews](https://www.reddit.com/r/cscareerquestions/comments/1jov24/heres_how_to_prepare_for_tech_interviews/)
 
